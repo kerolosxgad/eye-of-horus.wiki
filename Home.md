@@ -4,4 +4,4 @@ Here you can find the basic information about the satellites with small animated
 
 [The Website URL](https://www.eye-of-horus.live/)
 
-![Home](https://drive.google.com/file/d/1Z2Htx0STDZuBrQdxKMq4IIMSsCpeswmC/view)
+![Home](https://i.imgur.com/Y1czoPg.png)
